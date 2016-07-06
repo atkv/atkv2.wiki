@@ -1,0 +1,11 @@
+Se estiver interessado(a) em alterar/adicionar/remover funcionalidades para resolver algum problema:
+- Procure saber se o problema já foi resolvido em outras *issues*;
+- Crie uma issue explicando o problema, a solução (se necessário) e a justificativa.
+- A equipe discutirá sobre a issue e o classificará.
+- Se a issue for classificada como uma requisição de uma funcionalidade, então a equipe o incorporará ao processo de desenvolvimento (analisando a prioridade, a melhor entrega, prazo, demanda, complexidade...), numa filosofia baseada no SCRUM/Kanban.
+- A funcionalidade implicará em uma nova **feature branch**, indicando um ou mais responsáveis pelo seu desenvolvimento. O nome da feature é fNNN-AAAAA, onde NNN é o ID da issue em 3 dígitos (preenchidos com 0 à esquerda) e AAAAA é um nome curto (preferível não menos que 18 caracteres), para uma melhor identificação (nomes como f010, f032, f123 ficam confusos).
+- Tão logo uma **pull request** deve ser criada para a feature, para toda a equipe acompanhar o desenvolvimento.
+- Seguiremos o [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow/) como workflow de desenvolvimento, modificada para reduzir o tamanho do histórico:
+    - master branch: cada modificação no master é uma versão nova. É a branch mais estável, porém mais antiga;
+    - develop branch: mais instável, porém mais dinâmica e mais nova. As duas branches obrigatoriamente devem estar no estado correto (compilável, testável e usável);
+    - feature branch: modificações do develop. Cada feature branch serve apenas para um propósito/problema. Se for necessário modificar outra parte do sistema, salve o desenvolvimento da branch atual e crie uma nova (a partir do develop) apenas para modificar essa outra parte, que será propagada para outras feature branches.
